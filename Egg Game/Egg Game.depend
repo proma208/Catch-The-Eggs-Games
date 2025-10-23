@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1761014236 source:f:\code graphic\demo2\egg game\main.cpp
+	<GL/glut.h>
+	<stdlib.h>
+	<stdio.h>
+	<time.h>
+	<math.h>
+	<windows.h>
+	<mmsystem.h>
+
+1759938706 source:f:\code graphic\untitled2.c
+
